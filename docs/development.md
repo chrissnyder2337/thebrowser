@@ -72,11 +72,14 @@ With the default `sandbox` feature the bundler builds the `cdylib` (entry point
   so `--url=example.com` works.
 - `--retro=<look>`: use a retro look for this run without saving it (see the README's
   [Retro looks](../README.md#retro-looks)):
-  `geocities`, `early-web`, `portal`, `terminal` or `off`. `--geocities` is short for
+  `geocities`, `early-web`, `portal`, `terminal`, `settop` or `off`. `--geocities` is short for
   `--retro=geocities`.
 - `--ui=<mode>`: use a browser UI mode for this run without saving it (see
-  [docs/ui-modes/](ui-modes/)): `lantern`, `workstation-1993`, `toolbar-1996`, `desktop-1996`,
-  `applet-1997` or `terminal-1999`.
+  [docs/ui-modes/](ui-modes/)): `lantern`, `workstation-1993`, `workstation-1996`, `workstation-pc-1995`, `pc-1993`,
+  `toolbar-1995`, `toolbar-1996`, `suite-1997`, `desktop-1995`, `desktop-1996`, `desktop-1997`,
+  `desktop-1999`, `classic-1992`, `classic-1994`, `classic-1999`, `applet-1995`, `applet-1997`,
+  `tv-1996`, `tv-1997`, `terminal-1992`, `terminal-1999`, `dos-1996`, `cube-1990` or
+  `workspace-1997`.
 - `--self-test=<file>`: once the first page has loaded (or failed), write its
   URL, title and load status to `<file>` as `key=value` lines and quit. For
   `tests/smoke.sh`.
