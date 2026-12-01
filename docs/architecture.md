@@ -99,9 +99,10 @@ src/shell/selftest.rs           --self-test=<file>: report the first load and qu
 src/shell/util.rs               percent/HTML/JS escaping, URL-bar normalization, tiny JSON
 ui/chrome/chrome.js             controller shared by every chrome page (title channel, lantern.update)
 ui/chrome/<mode>/               each UI mode's toolbar.html and status.html (markup and CSS), and its pages.css
+ui/chrome/scrollbars.js, scrollbars/ each era's scrollbars (script and per-look CSS)
 ui/chrome/page-defaults.js      puts a UI mode's browser defaults (pages.css) under content pages
 ui/retro/runtime.js             retro looks engine (sheets, shadow trees, floating boxes, rescans)
-ui/retro/{geocities,early-web,portal,terminal}.js the looks
+ui/retro/{geocities,early-web,portal,terminal,settop}.js the looks
 ui/retro/splash.js              Flash-style splash intro
 ui/pages/*.html, common.css     internal page templates ({{PLACEHOLDER}} substitution)
 ui/dialup-images.js             "slow images" pacer injected into content pages
@@ -109,6 +110,7 @@ ui/lantern.txt, icons.txt       pixel art: the lantern (5 frames) and the toolba
 ui/appicon/                     generated window icons
 resources/mac, resources/win    bundle resources and generated .icns/.ico
 tools/make_icons.py             regenerates all app icons from ui/lantern.txt
+tools/cloud-setup.sh            installs what a cloud session needs to build and check (CEF, cross-check targets, linters)
 tools/bump-version.sh           bumps the version and opens the release pull request
 tools/oracle-guard.sh           CI check: product changes may not rewrite existing goldens or assertions
 tools/ui-shot.sh                screenshots Lantern in a UI mode under Xvfb, for fidelity checks

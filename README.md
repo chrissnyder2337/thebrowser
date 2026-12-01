@@ -62,6 +62,8 @@ that Lantern gives every web page:
 | GeoCities homepage (1998) | Starfield background, lime Comic Sans, rainbow headings, blinking links, ridged image borders, and a bottom bar with an UNDER CONSTRUCTION sign, a "Welcome!" marquee and a hit counter. A sparkle trail follows the mouse. |
 | Early web (1995) | The site's own style sheets are switched off, so the page shows as plain HTML: gray background, Times, blue and purple underlined links. A footer adds a "best viewed with" line, a hit counter and a last-updated date. |
 | Web portal (1997) | The page is squeezed into a 760px column (it has to fit 800x600) of small Arial on white, with headings on colored bars. A LanternNet header has a search box, a channel bar and a blinking 468x60 banner ad, and there's a copyright footer. Sticky headers go back into the page flow. |
+| Text terminal (1999) | The site's style sheets are switched off and the page is light grey monospace text on black, with images replaced by their alt text and links in green. The Text terminal UI mode's look. |
+| Set-top TV (1996) | One large-type column that fits a 544-pixel TV screen, black on grey-blue with the selected link in a yellow box. The Set-top TV UI modes' look. |
 
 The menu also turns on a **Flash-style splash intro**: entering a site shows a
 black screen with the site's name zooming in over a spinning ring, a
